@@ -4,11 +4,11 @@
 
 # 接入
 
-1. import "ImagePlayer.h"
+### 1.import "ImagePlayer.h"
 
-2. 务必先遵循代理 ImagePlayerDelegate
+### 2.务必先遵循代理 ImagePlayerDelegate
 
-3. 初始化player
+### 3.初始化player
 
 //初始化
 - (void)layoutPlayer {
@@ -22,7 +22,7 @@
 
 注意，这里ImagePlayer的尺寸比例是16:9
 
-4. 实现代理方法
+### 4.实现代理方法
 
 @required
 
